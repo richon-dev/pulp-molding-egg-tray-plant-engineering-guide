@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .bg { fill: #FFFFFF; }
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #475569; }
+      .sec-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; fill: #1E3A5F; }
+      .box-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0F172A; }
+      .box-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #334155; }
+      .badge-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #FFFFFF; }
+      .flow-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #1E40AF; }
+      .warn-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #B45309; }
+      .water-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #0E7490; }
+      .foot { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #64748B; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E7490"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1200" height="675"/>
+  <rect x="20" y="18" width="1160" height="639" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="66" rx="10" fill="#0F2942"/>
+  <rect x="20" y="72" width="1160" height="12" fill="#0F2942"/>
+  <text x="46" y="48" style="font-family:'Segoe UI',Arial,sans-serif;font-size:20px;font-weight:700;fill:#FFFFFF;">Figure 1. System-Level Mass, Thermal Energy, and Closed-Loop Water Boundary</text>
+  <text x="46" y="70" style="font-family:'Segoe UI',Arial,sans-serif;font-size:12.5px;fill:#CBD5E1;">Commercial Wet-Formed, Off-Mold Dried (Dry-Press) Egg Tray Line — Control Volume for Utility &amp; Process Engineering</text>
+
+  <!-- Top Input Row: Raw Material + Electrical + Thermal Fuel -->
+  <rect x="46" y="102" width="240" height="62" rx="7" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="60" y="124" class="box-title">Waste-Paper Furnish Input</text>
+  <text x="60" y="142" class="box-text">OCC / ONP / Mixed Waste Bales</text>
+  <text x="60" y="157" class="box-text">Pre-sorted; dry fiber mass balance</text>
+
+  <rect x="334" y="102" width="266" height="62" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="348" y="124" class="box-title">Electrical Power Boundary</text>
+  <text x="348" y="142" class="box-text">Installed kW vs. ~70% Planning Load</text>
+  <text x="348" y="157" class="box-text">Pulpers, vacuum pumps, fans, drives</text>
+
+  <rect x="648" y="102" width="268" height="62" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="662" y="124" class="box-title">Thermal Energy Input</text>
+  <text x="662" y="142" class="box-text">Natural Gas / Diesel / LPG / Biomass</text>
+  <text x="662" y="157" class="box-text">Or indirect steam / thermal-oil coil</text>
+
+  <rect x="946" y="102" width="208" height="62" rx="7" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="960" y="124" class="box-title">Finished Output Stream</text>
+  <text x="960" y="142" class="box-text">Dry Stacked Paper Egg Trays</text>
+  <text x="960" y="157" class="box-text">Target moisture &amp; stack rigidity</text>
+
+  <!-- Main Process Flow Band (Y=206 to 372) -->
+  <!-- Stage 1 -->
+  <rect x="46" y="210" width="236" height="156" rx="8" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="2"/>
+  <rect x="46" y="210" width="236" height="30" rx="8" fill="#1E3A8A"/>
+  <rect x="46" y="228" width="236" height="12" fill="#1E3A8A"/>
+  <text x="60" y="230" class="badge-text">STAGE 1: PULPING &amp; SCREENING</text>
+  <text x="60" y="262" class="box-text">• Hydrapulper disintegration</text>
+  <text x="60" y="281" class="box-text">• Trash/grit removal &amp; optional refiner</text>
+  <text x="60" y="300" class="box-text">• High-consistency &amp; dilution tanks</text>
+  <text x="60" y="319" class="box-text">• Pulp consistency regulation</text>
+  <text x="60" y="346" class="warn-label">Risk: Tape / film blinding mold mesh</text>
+
+  <!-- Stage 2 -->
+  <rect x="330" y="210" width="248" height="156" rx="8" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="2"/>
+  <rect x="330" y="210" width="248" height="30" rx="8" fill="#1E3A8A"/>
+  <rect x="330" y="228" width="248" height="12" fill="#1E3A8A"/>
+  <text x="344" y="230" class="badge-text">STAGE 2: ROTARY VACUUM FORMING</text>
+  <text x="344" y="262" class="box-text">• Rotary drum (3–64 mold faces)</text>
+  <text x="344" y="281" class="box-text">• Reference tier: 800–9,000 pcs/h</text>
+  <text x="344" y="300" class="box-text">• Vacuum separator &amp; seal-water level</text>
+  <text x="344" y="319" class="box-text">• Aluminum mold + wire mesh screen</text>
+  <text x="344" y="346" class="warn-label">Key KPI: Uniform wet-tray moisture</text>
+
+  <!-- Stage 3 -->
+  <rect x="626" y="210" width="268" height="156" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="626" y="210" width="268" height="30" rx="8" fill="#B45309"/>
+  <rect x="626" y="228" width="268" height="12" fill="#B45309"/>
+  <text x="640" y="230" class="badge-text">STAGE 3: THERMAL DRYING &amp; EXHAUST</text>
+  <text x="640" y="262" class="box-text">• Natural sun / Brick kiln / Metal line</text>
+  <text x="640" y="281" class="box-text">• Controlled hot-air recirculation</text>
+  <text x="640" y="300" class="box-text">• Moisture exhaust &amp; dust clearing</text>
+  <text x="640" y="319" class="box-text">• Evaporative water exits as vapor</text>
+  <text x="640" y="346" class="warn-label">Driver: Wet-end water load = fuel cost</text>
+
+  <!-- Stage 4 -->
+  <rect x="942" y="210" width="212" height="156" rx="8" fill="#FFFFFF" stroke="#047857" stroke-width="2"/>
+  <rect x="942" y="210" width="212" height="30" rx="8" fill="#047857"/>
+  <rect x="942" y="228" width="212" height="12" fill="#047857"/>
+  <text x="956" y="230" class="badge-text">STAGE 4: FINISHING &amp; PACKING</text>
+  <text x="956" y="262" class="box-text">• Optional post-drying hot press</text>
+  <text x="956" y="281" class="box-text">• Cooling before tight stacking</text>
+  <text x="956" y="300" class="box-text">• Auto counting &amp; stacker</text>
+  <text x="956" y="319" class="box-text">• Dry weight &amp; strength QC</text>
+  <text x="956" y="346" style="font-family:'Segoe UI',Arial,sans-serif;font-size:11px;font-weight:600;fill:#047857;">Gate: Avoid hot-stack re-softening</text>
+
+  <!-- Vertical Connectors from Top Row -->
+  <line x1="164" y1="164" x2="164" y2="206" stroke="#1D4ED8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="454" y1="164" x2="454" y2="206" stroke="#D97706" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <line x1="760" y1="164" x2="760" y2="206" stroke="#D97706" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <line x1="1048" y1="210" x2="1048" y2="168" stroke="#10B981" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Horizontal Main Process Arrows -->
+  <line x1="282" y1="288" x2="326" y2="288" stroke="#1D4ED8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <text x="285" y="278" class="flow-label">Pulp</text>
+  <line x1="578" y1="288" x2="622" y2="288" stroke="#1D4ED8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <text x="580" y="278" class="flow-label">Wet</text>
+  <line x1="894" y1="288" x2="938" y2="288" stroke="#1D4ED8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <text x="899" y="278" class="flow-label">Dry</text>
+
+  <!-- Bottom Band: Closed-Loop White-Water Recovery & 3-Stream Water Boundary -->
+  <rect x="46" y="422" width="1108" height="190" rx="8" fill="#ECFEFF" stroke="#0E7490" stroke-width="2"/>
+  <rect x="46" y="422" width="1108" height="30" rx="8" fill="#0E7490"/>
+  <rect x="46" y="440" width="1108" height="12" fill="#0E7490"/>
+  <text x="64" y="442" class="badge-text">CLOSED-LOOP PROCESS WATER CIRCUIT &amp; THREE-STREAM WATER ACCOUNTING BOUNDARY</text>
+
+  <!-- Return Arrow from Forming to Water Tank -->
+  <path d="M 454 366 L 454 418" stroke="#0E7490" stroke-width="2.5" fill="none" marker-end="url(#arrowTeal)"/>
+  <text x="464" y="400" class="water-label">Vacuum-extracted white water return</text>
+
+  <!-- Return Arrow from Water Circuit back to Pulping -->
+  <path d="M 164 422 L 164 370" stroke="#0E7490" stroke-width="2.5" fill="none" marker-end="url(#arrowTeal)"/>
+  <text x="174" y="400" class="water-label">Recirculated dilution water</text>
+
+  <!-- Exhaust Vapor Arrow from Dryer -->
+  <path d="M 760 366 L 760 418" stroke="#D97706" stroke-width="2" stroke-dasharray="5,4" fill="none" marker-end="url(#arrowAmber)"/>
+  <text x="770" y="400" class="warn-label">Evaporative water loss (drives makeup)</text>
+
+  <!-- 3 Water Sub-boxes inside bottom band -->
+  <rect x="66" y="468" width="336" height="126" rx="6" fill="#FFFFFF" stroke="#0891B2" stroke-width="1.5"/>
+  <text x="80" y="492" class="box-title">Stream A: Steady-State Process Makeup</text>
+  <text x="80" y="514" class="box-text">• Replenishes water evaporated in the dryer</text>
+  <text x="80" y="534" class="box-text">• Scales directly with wet-tray weight &amp; speed</text>
+  <text x="80" y="554" class="box-text">• Primary continuous water-cost variable</text>
+  <text x="80" y="578" class="water-label">Closed-loop ≠ zero fresh-water makeup</text>
+
+  <rect x="424" y="468" width="346" height="126" rx="6" fill="#FFFFFF" stroke="#0891B2" stroke-width="1.5"/>
+  <text x="438" y="492" class="box-title">Stream B: Initial Tank Fill &amp; Turnover</text>
+  <text x="438" y="514" class="box-text">• One-time commissioning fill of pulp/water tanks</text>
+  <text x="438" y="534" class="box-text">• Periodic sediment &amp; fines cleanout refills</text>
+  <text x="438" y="554" class="box-text">• Settle SS per local discharge codes</text>
+  <text x="438" y="578" class="water-label">Avoids distorting daily utility budgets</text>
+
+  <rect x="792" y="468" width="342" height="126" rx="6" fill="#FFFFFF" stroke="#0891B2" stroke-width="1.5"/>
+  <text x="806" y="492" class="box-title">Stream C: Mold Mesh &amp; Floor Washdown</text>
+  <text x="806" y="514" class="box-text">• High-pressure clean-water rinsing of wire mesh</text>
+  <text x="806" y="534" class="box-text">• Shift-end sanitation &amp; line changeover flushing</text>
+  <text x="806" y="554" class="box-text">• Requires dedicated clean-water pressure header</text>
+  <text x="806" y="578" class="water-label">Protects vacuum drainage &amp; shift uptime</text>
+
+  <!-- Footer -->
+  <text x="46" y="642" class="foot">Engineering Control-Volume Schematic (Original, Watermark-Free) | Reference Technical Report v1.0 | Dec 2026 | Units &amp; load factors subject to site-specific machine configuration.</text>
+</svg>
