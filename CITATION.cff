@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use these engineering checklists or control-volume diagrams in plant feasibility studies or technical documentation, please cite the archived Zenodo technical report below."
+type: report
+title: "Engineering Boundaries for Commercial Recycled-Fiber Egg Tray Production Plants: Capacity Sizing, Drying Thermal Architecture, Utility Loads, and Closed-Loop Process Water"
+version: "1.0"
+date-released: "2026-12-22"
+doi: "10.5281/zenodo.25524060"
+url: "https://zenodo.org/records/25524060"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Lee"
+    given-names: "Rico"
+    affiliation: "RICHON GROUP CO., LTD. (Richon), Shijiazhuang, Hebei, China"
+    email: "sales@richongroup.com"
+keywords:
+  - "pulp molding"
+  - "molded fiber packaging"
+  - "paper egg tray production line"
+  - "rotary vacuum forming"
+  - "industrial drying systems"
+  - "closed-loop process water"
+  - "waste paper recycling"
+  - "plant utility engineering"
+preferred-citation:
+  type: report
+  title: "Engineering Boundaries for Commercial Recycled-Fiber Egg Tray Production Plants: Capacity Sizing, Drying Thermal Architecture, Utility Loads, and Closed-Loop Process Water"
+  authors:
+    - family-names: "Lee"
+      given-names: "Rico"
+      affiliation: "RICHON GROUP CO., LTD. (Richon), Shijiazhuang, Hebei, China"
+  year: 2026
+  month: 12
+  version: "1.0"
+  doi: "10.5281/zenodo.25524060"
+  url: "https://doi.org/10.5281/zenodo.25524060"
+  publisher:
+    name: "Zenodo"
